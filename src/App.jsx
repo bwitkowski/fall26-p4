@@ -4,7 +4,7 @@ import Header from './components/Header'
 
 function App() {
   const [count, setCount] = useState(0)
-  const [message, setMessage] = useState('Brewers win the world series!')
+  const [message, setMessage] = useState('Packers win the super bowl!')
 
   return (
     <>
